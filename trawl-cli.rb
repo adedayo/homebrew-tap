@@ -16,29 +16,29 @@
 class TrawlCli < Formula
   desc "Continuous external attack surface monitoring, headless server and CLI"
   homepage "https://github.com/adedayo/trawl"
-  version "0.4.1"
+  version "0.4.2"
   license "Apache-2.0"
   head "https://github.com/adedayo/trawl.git", branch: "main"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/adedayo/trawl/releases/download/v#{version}/trawl_Darwin_x86_64.tar.gz"
-      sha256 "6458c48556eddb0abeb79e8a6523e27934c4cbea026321e99767b8b89ca885b6"
+      sha256 "1fb81be5a09f96d97fa86223c82b16e6838faea2fdfc5637dd705138cd89e246"
     end
     if Hardware::CPU.arm?
       url "https://github.com/adedayo/trawl/releases/download/v#{version}/trawl_Darwin_arm64.tar.gz"
-      sha256 "d42e658099854ba1d6c35d1270bb6e98f5573bbd906b583cb6a3e5ab16508642"
+      sha256 "959daf173f92328084ec1621b8b65448b87243dee2931404dd195365eba15c7a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/adedayo/trawl/releases/download/v#{version}/trawl_Linux_x86_64.tar.gz"
-      sha256 "1b366349b210f7a271b468490be4671cb0bb2c8006b1045952a6791b3357a134"
+      sha256 "17ec6b79b74d32cf994832b0803592746537a50ba7a3d538f764360d027ce366"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/adedayo/trawl/releases/download/v#{version}/trawl_Linux_arm64.tar.gz"
-      sha256 "db644f3b71b9b1969a49ab3fb5667116954e67c753b06a41ec9fb9dffac6be23"
+      sha256 "46f7af61a2a98521ad93cde7a26204e4e4420b7d597dafe0fc651468416f7f8d"
     end
   end
 
