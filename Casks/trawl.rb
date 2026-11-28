@@ -3,8 +3,8 @@ cask "trawl" do
   # :no_check — that setting tells Homebrew to install whatever happens to be
   # at the URL, which removes the only integrity check in the install path and
   # is a strange thing for a security tool to ask its users to accept.
-  version "0.4.2"
-  sha256 "11fc5a4ed4e2c98cb59c8973c0498a5a9edb0be205e90d7ea957e03694842881"
+  version "0.4.3"
+  sha256 "90e29a4ed3c7eb5c7e1d64acfcbfb6f4ee545de528a1a83b0c571dbc2104c9a2"
 
   # No `verified:` parameter. It is deprecated: it existed to assert that a URL
   # whose host differs from the homepage is nevertheless the right one, and
