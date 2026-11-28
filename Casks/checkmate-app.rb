@@ -4,8 +4,8 @@ cask "checkmate-app" do
   # install whatever happens to be at the URL, which removes the only integrity
   # check in the macOS install path and is a strange thing for a security
   # scanner to ask its users to accept.
-  version "2.4.1"
-  sha256 "1926f5ca4d9ac846dca1e47484448b3768cec414b17523a8e062b85d4b6aea47"
+  version "2.5.0"
+  sha256 "3387e671a759af3294912d500b949afe55cb6676c0c19c8295c5c6ed1fd46b6f"
 
   # No `verified:` parameter. It is deprecated: it existed to assert that a URL
   # whose host differs from the homepage is nevertheless the right one, and
@@ -37,9 +37,9 @@ cask "checkmate-app" do
   # style` flags a cask with a macOS-only artifact that omits it.
   depends_on :macos
 
-  # CheckMate.app, matching outputfilename in wails.json. The previous value
-  # was "checkmate-app.app", which no build has ever produced — the cask would
-  # have failed to link on install.
+  # CheckMate.app, matching info.productName in build/config.yml. The previous
+  # value was "checkmate-app.app", which no build has ever produced — the cask
+  # would have failed to link on install.
   app "CheckMate.app"
 
   # CheckMate is ad-hoc signed, not notarised — see docs/distribution.md for why
