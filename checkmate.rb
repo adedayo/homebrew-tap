@@ -5,21 +5,21 @@
 class Checkmate < Formula
   desc "CheckMate is a code security analysis tool."
   homepage "https://github.com/adedayo/checkmate"
-  version "1.9.0"
+  version "1.10.0"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/adedayo/checkmate/releases/download/v1.9.0/checkmate_Darwin_x86_64.tar.gz"
-      sha256 "cbe0ce60503b9d5fe47206853d7c875fffbb99ddff93a7ab8e49370bc9b649c3"
+      url "https://github.com/adedayo/checkmate/releases/download/v1.10.0/checkmate_Darwin_x86_64.tar.gz"
+      sha256 "e339abd11b315e53526a7a0a6ffc0212208ad35454449509a3e4ef2380c5e4fe"
 
       define_method(:install) do
         bin.install "checkmate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/adedayo/checkmate/releases/download/v1.9.0/checkmate_Darwin_arm64.tar.gz"
-      sha256 "5dbe279b92c126b658b364c48bab9dabe8dec6bb4a5eb6a01ed16d8902936bf4"
+      url "https://github.com/adedayo/checkmate/releases/download/v1.10.0/checkmate_Darwin_arm64.tar.gz"
+      sha256 "47889ac979cd18df35be99dc3ed8837fd89371954d82881943544e212976597a"
 
       define_method(:install) do
         bin.install "checkmate"
@@ -29,15 +29,15 @@ class Checkmate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/adedayo/checkmate/releases/download/v1.9.0/checkmate_Linux_x86_64.tar.gz"
-      sha256 "ac4e7e17bffe6c146b4986f93a88ba9c0fe996200bf9477d6e8ea91bbc7d62ea"
+      url "https://github.com/adedayo/checkmate/releases/download/v1.10.0/checkmate_Linux_x86_64.tar.gz"
+      sha256 "b9b4c71c9fdd3c257f4f645cecbbed0e597d6a5868e844b0f72487199f0969ae"
       define_method(:install) do
         bin.install "checkmate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/adedayo/checkmate/releases/download/v1.9.0/checkmate_Linux_arm64.tar.gz"
-      sha256 "e535a259767b76d5ecb45d39ef6b7530909f620cd74660e56f6e1d0478e56409"
+      url "https://github.com/adedayo/checkmate/releases/download/v1.10.0/checkmate_Linux_arm64.tar.gz"
+      sha256 "92ebbfb091b812770d81be03f44dc7bd207c27538834c876264beda1542152e3"
       define_method(:install) do
         bin.install "checkmate"
       end
