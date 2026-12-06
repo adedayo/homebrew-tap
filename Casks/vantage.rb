@@ -7,25 +7,25 @@ cask "vantage" do
         must_succeed: false
   end
 
-  version "1.8.0"
+  version "1.9.0"
 
   on_macos do
     on_arm do
-      sha256 "ffb21a3f5c755326f039a9257ccf25928dbc6ee6b944c8ef400f4e43fd890dc6"
+      sha256 "7c9b7fcae1a627baab80532db0f0b6bce520acc3c5ce52d115713d3bbf38ec25"
       url "https://github.com/adedayo/vantage/releases/download/v#{version}/vantage_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "04b193b400b529b30fef3ee7381ede6bfe1719b8702658c242fb8034c024b328"
+      sha256 "e8fbb77e9f34ef2dc9ee98be4a3e3a4e9f4a1e8be8ff984761eaac36ae36f803"
       url "https://github.com/adedayo/vantage/releases/download/v#{version}/vantage_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "95b37c6cb4774c582d049a187538bf67e21a9ed98e262cec279e73cef2ab89bb"
+      sha256 "51971d76ac69451f901032087530c4714657a9acf4b5acda7bba9ce6ee2686b2"
       url "https://github.com/adedayo/vantage/releases/download/v#{version}/vantage_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "94ef5e012a0bc23f8007e220fe4e2fe73bca2afeef9257cddfcbb573a4c21b1e"
+      sha256 "c8d48d6168666d6343a973df8580ff2c16bfb617b3896b0903ff7037118237b8"
       url "https://github.com/adedayo/vantage/releases/download/v#{version}/vantage_#{version}_linux_amd64.tar.gz"
     end
   end
